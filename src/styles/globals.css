@@ -1,11 +1,15 @@
+@import url('../../public/fonts/test-soehne-buch-kursiv.woff2');
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
+
+
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #F4F4F4;
     --foreground: #ededed;
   }
 }
@@ -14,6 +18,9 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
+  font-family: 'Test Soehne Buch Kursiv', Arial, Helvetica, sans-serif;
+  color: #000000;
+  background-color: #F4F4F4;
 }
 
 body {

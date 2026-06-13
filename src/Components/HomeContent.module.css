@@ -1,0 +1,184 @@
+.shell {
+  min-height: 100vh;
+  background: #f4f4f4;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.logoHeader {
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #f4f4f4;
+}
+
+.logoHeader p {
+  color: #6d6d6d;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.testLogo {
+  filter: invert(1);
+  object-fit: contain;
+}
+
+.cardPage {
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 0 88px 18px;
+}
+
+.cardScroller {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 0 24px 20px 0;
+  scroll-snap-type: x mandatory;
+}
+
+.cardScroller > * {
+  scroll-snap-align: start;
+}
+
+.cardScroller::-webkit-scrollbar {
+  height: 8px;
+}
+
+.cardScroller::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #c8c8c8;
+}
+
+.articlePane {
+  width: min(100%, 760px);
+  min-height: calc(100vh - 190px);
+  margin: 0 auto;
+  background: #ffffff;
+}
+
+.heroImageWrap {
+  position: relative;
+  width: 100%;
+  min-height: 360px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #d8d8d8;
+}
+
+.heroImage {
+  object-fit: cover;
+}
+
+.articleBody {
+  max-width: 760px;
+  padding: 42px 72px 78px;
+}
+
+.articleTag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  margin-bottom: 24px;
+  border-radius: 999px;
+  background: #000000;
+  color: #ffffff;
+  padding: 0 15px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.articleBody h1 {
+  max-width: 680px;
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+
+.articleBody p {
+  margin-top: 22px;
+  color: #101010;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+.articleBody .lead {
+  margin-top: 0;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.42;
+}
+
+.emptyState {
+  display: grid;
+  min-height: 240px;
+  place-items: center;
+  color: #555555;
+}
+
+@media (max-width: 980px) {
+  .cardPage {
+    padding: 0 0 32px 18px;
+  }
+
+  .articlePane {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .logoHeader {
+    min-height: 164px;
+  }
+
+  .cardPage {
+    padding-left: 14px;
+  }
+
+  .cardScroller {
+    gap: 12px;
+    padding-right: 18px;
+  }
+
+  .articlePane {
+    width: 100%;
+  }
+
+  .heroImageWrap {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .articleBody {
+    padding: 28px 28px 56px;
+  }
+
+  .articleBody h1 {
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .articleBody .lead {
+    font-size: 13px;
+    line-height: 1.42;
+  }
+
+  .articleBody p {
+    margin-top: 16px;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .articleTag {
+    min-height: 18px;
+    margin-bottom: 18px;
+    padding: 0 10px;
+    font-size: 7px;
+  }
+}
